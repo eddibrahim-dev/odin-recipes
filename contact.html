@@ -4,11 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact &amp; Recipe Requests | Mediterranean &amp; Egyptian Kitchen</title>
 </head>
 
 <body>
+    <header>
+        <h1>Suggest a Recipe</h1>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
 
+    <main>
+        <p>Have a dish you want added to the recipe collection? Send the details below.</p>
+
+        <form action="#" method="post">
+            <div>
+                <label for="visitor-name">Your Name</label><br>
+                <input type="text" id="visitor-name" name="visitor_name" placeholder="Edward Ibrahim" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="visitor-email">Email Address</label><br>
+                <input type="email" id="visitor-email" name="visitor_email" placeholder="you@example.com" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="recipe-request">Recipe Request &amp; Notes</label><br>
+                <textarea id="recipe-request" name="recipe_request" rows="4" cols="40"
+                    placeholder="Share the dish name, key ingredients, or preparation notes..." required></textarea>
+            </div>
+
+            <br>
+
+            <button type="submit">Send Recipe</button>
+        </form>
+    </main>
+
+    <footer>
+        <p><a href="index.html">Back to All Recipes</a></p>
+    </footer>
 </body>
 
 </html>
